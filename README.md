@@ -1,0 +1,35 @@
+# Punto Violeta Scout
+
+Web/landing de apoyo al Punto Violeta Scout: información sobre violencia de género y acoso en la adolescencia, recursos de ayuda y un juego test para repartir merchandising.
+
+Pensada para la Actividad Regional de Scouts de Extremadura (ASDEEX), pero reutilizable en cualquier Punto Violeta de ASDE Scouts de España.
+
+## Cómo usarla
+
+Es una web estática, sin dependencias ni compilación, y **funciona sin conexión** (útil si en la actividad no hay cobertura).
+
+- **En local / en la tablet del stand:** abre `index.html` en el navegador.
+- **Publicarla:** sube la carpeta tal cual a GitHub Pages, Netlify, etc. Con un código QR que apunte a la URL, los chavales pueden jugar desde su móvil.
+
+## Personalizar
+
+| Qué | Dónde |
+|---|---|
+| Federación, nombre de la actividad, nº de preguntas y aciertos para el premio | `js/config.js` |
+| Banco de preguntas | `js/preguntas.js` |
+| Textos informativos y teléfonos | `index.html` |
+| Colores y estilos | `css/styles.css` (variables al principio; el violeta es el del logo, `#4e136f`) |
+| Logo (flor de lis) | `img/flor-de-lis-violeta.png` y `img/flor-de-lis-blanca.png`, con fondo transparente |
+
+## El juego
+
+- Cada partida saca **3 preguntas al azar** del banco y baraja el orden de las respuestas (salvo las marcadas con `ordenFijo`).
+- Tras cada respuesta se muestra si es correcta y una explicación.
+- Con **2 aciertos o más** aparece un ticket de premio con un código y la hora, para enseñarlo en el stand.
+- En un mismo dispositivo se evita repetir las preguntas de las últimas partidas.
+- El botón **«Nueva persona»** deja el juego listo para la siguiente persona.
+
+## Privacidad y seguridad
+
+- No se recogen ni se envían datos personales; solo se guarda en el propio dispositivo qué preguntas salieron recientemente.
+- El botón **«Salir rápido»** saca de la página al instante (hacia la web de AEMET) sin dejarla en el historial de «atrás».

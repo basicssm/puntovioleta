@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#4e136f">
+  <meta name="description" content="Punto Violeta de Scouts de Extremadura (ASDEEX): información sobre violencia de género y acoso en la adolescencia, recursos de ayuda y juego.">
+  <title>Punto Violeta · Scouts de Extremadura</title>
+  <link rel="icon" type="image/png" href="img/flor-de-lis-violeta.png">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Franja de ayuda siempre visible -->
+  <div class="helpstrip" role="region" aria-label="Teléfonos de ayuda">
+    <div class="wrap helpstrip__inner">
+      <p class="helpstrip__text">
+        <span class="helpstrip__label">¿Necesitas ayuda?</span>
+        <a href="tel:016"><strong>016</strong><span class="hide-sm"> · 24 h, gratuito</span></a>
+        <a href="https://wa.me/34600000016" rel="noopener" class="hide-xs">WhatsApp <strong>600 000 016</strong></a>
+        <a href="tel:112">Emergencias <strong>112</strong></a>
+      </p>
+      <button class="helpstrip__exit" id="salida-rapida" type="button" title="Sal de esta página al instante">Salir rápido</button>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="wrap header__inner">
+      <a class="brand" href="#inicio" aria-label="Punto Violeta, inicio">
+        <img src="img/flor-de-lis-violeta.png" alt="" width="40" height="47">
+        <span class="brand__text">
+          <strong>Punto Violeta</strong>
+          <span data-config="federacion"></span>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Secciones">
+        <a href="#que-es">Qué es</a>
+        <a href="#aprende">Aprende</a>
+        <a href="#ayuda" class="nav__help">Pide ayuda</a>
+        <a href="#juego">Juego</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inicio">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="wrap hero__grid">
+        <div class="hero__text">
+          <p class="hero__event" data-config="actividad"></p>
+          <h1>Un espacio seguro para hablar, preguntar y pedir ayuda.</h1>
+          <p class="hero__lead">El Punto Violeta está aquí para informarte sobre la violencia machista y el acoso, y para acompañarte si algo te preocupa. Te escuchamos, te creemos y no te juzgamos.</p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#aprende">Aprende a reconocerlo</a>
+            <a class="btn btn--secondary" href="#ayuda">Dónde pedir ayuda</a>
+          </div>
+        </div>
+        <div class="hero__art" aria-hidden="true">
+          <img src="img/flor-de-lis-violeta.png" alt="" width="459" height="539">
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ QUÉ ES ============ -->
+    <section id="que-es" class="section">
+      <div class="wrap">
+        <header class="section__head">
+          <h2>¿Qué es el Punto Violeta?</h2>
+          <p>Un espacio de sensibilización, prevención y atención temprana frente a las violencias machistas en nuestras actividades. Te damos información, un lugar tranquilo y te orientamos hacia los recursos especializados que necesites.</p>
+        </header>
+
+        <div class="split">
+          <div class="split__col">
+            <h3>Es</h3>
+            <ul class="list">
+              <li>Un lugar tranquilo y privado donde hablar con confianza.</li>
+              <li>Información sobre violencias, buen trato y recursos.</li>
+              <li>Orientación hacia servicios especializados.</li>
+              <li>Un equipo que respeta tus decisiones.</li>
+            </ul>
+          </div>
+          <div class="split__col">
+            <h3>No es</h3>
+            <ul class="list list--muted">
+              <li>Un servicio de atención psicológica o terapia.</li>
+              <li>Un sustituto de la policía o de los servicios de emergencia.</li>
+              <li>Un sitio donde te vayan a juzgar o a pedir pruebas.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="promise">
+          <h3>Si vienes a contarnos algo</h3>
+          <ol class="promise__list">
+            <li><strong>Te atendemos en privado.</strong> Lo que cuentes es confidencial.</li>
+            <li><strong>Te escuchamos y te creemos.</strong> Sin culparte ni poner en duda lo que te ha pasado.</li>
+            <li><strong>Respetamos lo que decidas.</strong> Tú eliges si quieres llamar a un recurso o denunciar.</li>
+            <li><strong>No nos enfrentamos al agresor.</strong> Eso corresponde a las fuerzas de seguridad; nuestra prioridad es tu bienestar.</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ APRENDE ============ -->
+    <section id="aprende" class="section section--soft">
+      <div class="wrap">
+        <header class="section__head">
+          <h2>Aprende a reconocerlo</h2>
+          <p>Ponerle nombre a lo que pasa es el primer paso para cambiarlo.</p>
+        </header>
+
+        <div class="accordion">
+
+          <details class="acc" open>
+            <summary>El iceberg de la violencia machista</summary>
+            <div class="acc__body">
+              <div class="iceberg">
+                <div class="iceberg__row iceberg__row--top">
+                  <span class="iceberg__tag">Lo que se ve</span>
+                  <p>Agresiones físicas, agresiones sexuales, asesinatos.</p>
+                </div>
+                <div class="iceberg__row iceberg__row--base">
+                  <span class="iceberg__tag">Lo que no se ve</span>
+                  <p>Control del móvil y de la ropa, celos «por amor», insultos y humillaciones, aislarte de tus amistades, chistes machistas, estereotipos, chantajes.</p>
+                </div>
+              </div>
+              <p>La violencia física y los asesinatos son solo la punta. Debajo hay muchas conductas normalizadas que la sostienen. Detectarlas a tiempo es la clave.</p>
+            </div>
+          </details>
+
+          <details class="acc">
+            <summary>Tipos de violencia machista</summary>
+            <div class="acc__body">
+              <dl class="terms">
+                <div><dt>Física</dt><dd>Agresiones sobre el cuerpo que causan daño o lesiones: desde empujones o bofetadas hasta agresiones graves o el asesinato.</dd></div>
+                <div><dt>Psicológica</dt><dd>Insultos, humillaciones, amenazas y control de tu ropa, tus redes, tus horarios o con quién vas. También aislarte de tu gente.</dd></div>
+                <div><dt>Sexual</dt><dd>Cualquier acto sexual sin consentimiento, en persona o en digital: tocamientos, insinuaciones, difundir imágenes íntimas o extorsionar con ellas.</dd></div>
+                <div><dt>Económica</dt><dd>Controlar el dinero de otra persona e impedirle acceder a sus propios recursos o a un trabajo.</dd></div>
+                <div><dt>Simbólica</dt><dd>Mensajes, canciones, anuncios y relatos que presentan la desigualdad entre hombres y mujeres como algo normal.</dd></div>
+              </dl>
+            </div>
+          </details>
+
+          <details class="acc">
+            <summary>Señales de alerta en una relación</summary>
+            <div class="acc__body">
+              <p>Si te pasa algo de esto, no es amor, es control:</p>
+              <ul class="list">
+                <li>Te pide las contraseñas o revisa tu móvil.</li>
+                <li>Se enfada si quedas con tus amistades o no contestas al momento.</li>
+                <li>Opina sobre cómo vistes y te pide que cambies.</li>
+                <li>Te hace sentir culpable de sus enfados.</li>
+                <li>Te presiona para enviar fotos o para hacer algo que no quieres.</li>
+                <li>Te insulta o se ríe de ti «en broma» delante de otra gente.</li>
+              </ul>
+              <p class="aside">Los celos no son una prueba de amor. En una relación sana hay confianza, respeto y libertad.</p>
+            </div>
+          </details>
+
+          <details class="acc">
+            <summary>Ciberviolencias</summary>
+            <div class="acc__body">
+              <dl class="terms">
+                <div><dt>Acoso de género online</dt><dd>Comentarios hostiles e insultos en redes sobre el cuerpo, la imagen, la expresión de género o la orientación sexual, para intimidar y silenciar.</dd></div>
+                <div><dt>Sextorsión</dt><dd>Chantaje con difundir fotos o vídeos íntimos que compartiste en confianza si no haces lo que te piden. La culpa nunca es de quien compartió la imagen, sino de quien la usa para chantajear.</dd></div>
+              </dl>
+              <p>En Internet todo se puede copiar y hacerse viral en minutos, y tus datos pueden quedar expuestos sin tu permiso. Por eso la violencia digital hace tanto daño.</p>
+              <p class="aside">Si te pasa: guarda capturas, no cedas al chantaje, bloquea y cuéntaselo a alguien de confianza. También puedes llamar al <a href="tel:017">017</a>, la línea de ayuda en ciberseguridad.</p>
+            </div>
+          </details>
+
+          <details class="acc">
+            <summary>Empoderamiento digital</summary>
+            <div class="acc__body">
+              <p>No se trata de prohibirte el móvil ni de meterte miedo, sino de usarlo con cabeza:</p>
+              <ul class="list">
+                <li>Revisa la privacidad de tus perfiles y quién ve lo que publicas.</li>
+                <li>Pide permiso antes de subir o reenviar una foto de otra persona.</li>
+                <li>Si te llega contenido íntimo de alguien, no lo reenvíes: bórralo.</li>
+                <li>Comparte tu ubicación en tiempo real solo con quien tú decidas.</li>
+                <li>Practica el buen trato también en grupos y comentarios.</li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="acc">
+            <summary>Socialización de género</summary>
+            <div class="acc__body">
+              <dl class="terms">
+                <div><dt>Mandatos de género</dt><dd>Desde pequeños aprendemos roles distintos: a las chicas se les asigna cuidar, depender afectivamente y ser pasivas; a los chicos, proveer, controlar, competir y no mostrar emociones, salvo la rabia.</dd></div>
+                <div><dt>Masculinidad hegemónica</dt><dd>El modelo que premia la violencia contra las mujeres, contra otros chicos a los que ve como rivales y contra quien no encaja en el molde.</dd></div>
+                <div><dt>Cultura de la violación</dt><dd>Cuando chistes, canciones o noticias normalizan las agresiones sexuales o culpan a la víctima («¿cómo iba vestida?»).</dd></div>
+                <div><dt>Espacios para todo el mundo</dt><dd>Los patios con variedad de juegos y zonas de descanso tienen menos agresiones que los dominados por una sola actividad competitiva. Lo mismo vale para nuestros campamentos.</dd></div>
+              </dl>
+            </div>
+          </details>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ AYUDA ============ -->
+    <section id="ayuda" class="section">
+      <div class="wrap">
+        <header class="section__head">
+          <h2>Dónde pedir ayuda</h2>
+          <p>Si algo te preocupa, por ti o por alguien cercano, hay profesionales preparados para ayudarte. Todos estos servicios son gratuitos y confidenciales.</p>
+        </header>
+
+        <ul class="contacts">
+          <li class="contact contact--featured">
+            <div class="contact__info">
+              <span class="contact__name">Atención a víctimas de violencia machista</span>
+              <span class="contact__desc">24 horas. No aparece en la factura; recuerda borrar la llamada del historial del móvil.</span>
+            </div>
+            <a class="contact__num" href="tel:016">016</a>
+          </li>
+          <li class="contact">
+            <div class="contact__info">
+              <span class="contact__name">WhatsApp del 016</span>
+              <span class="contact__desc">Si prefieres escribir en lugar de llamar.</span>
+            </div>
+            <a class="contact__num" href="https://wa.me/34600000016" rel="noopener">600 000 016</a>
+          </li>
+          <li class="contact">
+            <div class="contact__info">
+              <span class="contact__name">Correo del 016</span>
+              <span class="contact__desc">Para consultas por escrito.</span>
+            </div>
+            <a class="contact__num contact__num--text" href="mailto:016-online@igualdad.gob.es">016-online@igualdad.gob.es</a>
+          </li>
+          <li class="contact">
+            <div class="contact__info">
+              <span class="contact__name">Fundación ANAR</span>
+              <span class="contact__desc">Ayuda a niñas, niños y adolescentes. 24 horas.</span>
+            </div>
+            <a class="contact__num" href="tel:900202010">900 20 20 10</a>
+          </li>
+          <li class="contact">
+            <div class="contact__info">
+              <span class="contact__name">Ayuda en ciberseguridad (INCIBE)</span>
+              <span class="contact__desc">Sextorsión, suplantaciones o problemas en redes.</span>
+            </div>
+            <a class="contact__num" href="tel:017">017</a>
+          </li>
+        </ul>
+
+        <div class="emergency">
+          <p><strong>Si hay peligro inmediato</strong>, llama a emergencias.</p>
+          <div class="emergency__nums">
+            <a href="tel:112">112 <span>Emergencias</span></a>
+            <a href="tel:091">091 <span>Policía Nacional</span></a>
+            <a href="tel:062">062 <span>Guardia Civil</span></a>
+          </div>
+        </div>
+
+        <p class="aside aside--box">Scouts de España cuenta además con un <strong>Canal de Denuncias</strong> oficial ante situaciones de acoso sexual o por razón de sexo. Pregunta en el Punto Violeta y te explicamos cómo usarlo.</p>
+      </div>
+    </section>
+
+    <!-- ============ JUEGO ============ -->
+    <section id="juego" class="section section--game">
+      <div class="wrap wrap--narrow">
+        <header class="section__head section__head--center">
+          <h2 class="game__heading">¿Te atreves con <span data-n="preguntas"></span> preguntas?</h2>
+          <p>Pon a prueba lo que has aprendido. Si aciertas al menos <span data-n="aciertos"></span>, pasa por el Punto Violeta a por un detalle.</p>
+        </header>
+
+        <div class="game" id="game" aria-live="polite">
+
+          <!-- Inicio -->
+          <div class="screen screen--center" data-screen="intro">
+            <button class="btn btn--secondary" id="btn-start" type="button">Empezar</button>
+          </div>
+
+          <!-- Pregunta -->
+          <div class="screen" data-screen="question" hidden>
+            <div class="progress">
+              <span class="progress__label" id="q-counter"></span>
+              <span class="progress__track" aria-hidden="true"><span class="progress__bar" id="q-bar"></span></span>
+            </div>
+            <p class="q__topic" id="q-block"></p>
+            <h3 class="q__text" id="q-text"></h3>
+            <div class="options" id="q-options"></div>
+            <div class="feedback" id="q-feedback" hidden>
+              <p class="feedback__title" id="q-feedback-title"></p>
+              <p class="feedback__text" id="q-feedback-text"></p>
+              <button class="btn btn--primary btn--wide" id="btn-next" type="button">Siguiente</button>
+            </div>
+          </div>
+
+          <!-- Premio -->
+          <div class="screen screen--center" data-screen="win" hidden>
+            <div class="ticket">
+              <img class="ticket__logo" src="img/flor-de-lis-blanca.png" alt="" width="56" height="66">
+              <p class="ticket__title">¡Enhorabuena!</p>
+              <p class="ticket__score" id="win-score"></p>
+              <p class="ticket__text">Enseña esta pantalla en el Punto Violeta para recoger tu regalo.</p>
+              <div class="ticket__cut" aria-hidden="true"></div>
+              <dl class="ticket__meta">
+                <div><dt>Código</dt><dd id="win-code"></dd></div>
+                <div><dt>Hora</dt><dd id="win-time"></dd></div>
+              </dl>
+            </div>
+            <button class="btn btn--secondary" data-action="reset" type="button">Nueva persona</button>
+          </div>
+
+          <!-- No alcanza -->
+          <div class="screen screen--center" data-screen="lose" hidden>
+            <p class="game__result" id="lose-score"></p>
+            <p class="game__intro">¡Casi! Echa un vistazo a la sección <a href="#aprende">Aprende a reconocerlo</a> y vuelve a intentarlo.</p>
+            <div class="game__actions">
+              <button class="btn btn--primary" data-action="retry" type="button">Intentarlo otra vez</button>
+              <button class="btn btn--secondary" data-action="reset" type="button">Volver al inicio</button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <img src="img/flor-de-lis-blanca.png" alt="" width="36" height="42">
+      <div>
+        <p><strong>Punto Violeta</strong> · <span data-config="federacion"></span></p>
+        <p class="footer__small">Federación integrada en ASDE Scouts de España. Esta web no recoge datos personales.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/preguntas.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
