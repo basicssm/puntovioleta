@@ -15,11 +15,11 @@ Es una web estática, sin dependencias ni compilación, y **funciona sin conexi�
 
 | Qué | Dónde |
 |---|---|
-| Federación, nombre de la actividad, nº de preguntas y aciertos para el premio | `js/config.js` |
+| Federación, nº de preguntas y aciertos para el premio | `js/config.js` |
 | Banco de preguntas | `js/preguntas.js` |
 | Textos informativos y teléfonos | `index.html` |
-| Colores y estilos | `css/styles.css` (variables al principio; el violeta es el del logo, `#4e136f`) |
-| Logo (flor de lis) | `img/flor-de-lis-violeta.png` y `img/flor-de-lis-blanca.png`, con fondo transparente |
+| Colores y estilos | `css/styles.css` (variables al principio; el violeta es el del logo, `#5a29be`) |
+| Logos | `img/logo-punto-violeta.png` (logo completo), `img/logo-circulo.png` y `img/logo-circulo-blanco.png` (solo el círculo), `img/flor-de-lis-blanca.png` (pie de página). Todos con fondo transparente |
 
 ## El juego
 

@@ -7,8 +7,6 @@
 window.PV_CONFIG = {
   // Nombre que aparece en la cabecera
   federacion: "Scouts de Extremadura · ASDEEX",
-  // Nombre de la actividad (aparece en la portada)
-  actividad: "Actividad Regional",
 
   // Juego
   preguntasPorPartida: 3,

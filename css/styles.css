@@ -4,13 +4,14 @@
    ========================================================= */
 
 :root {
-  /* Violeta corporativo (el del logo) y derivados */
-  --brand:        #4e136f;
-  --brand-dark:   #3a0e53;
-  --brand-mid:    #7a4a96;
-  --brand-line:   #e4d9ec;
-  --brand-soft:   #f5f0f8;
-  --brand-softer: #faf8fc;
+  /* Violeta corporativo: el del logo del Punto Violeta Scout (#5a29be) */
+  --brand:        #5a29be;
+  --brand-dark:   #3b1a8f;
+  --brand-ink:    #2c1468;
+  --brand-mid:    #7f5cd3;
+  --brand-line:   #e2dbf5;
+  --brand-soft:   #f1edfc;
+  --brand-softer: #f9f7fe;
 
   --bg:     #ffffff;
   --text:   #2a2230;
@@ -40,7 +41,7 @@ body {
 }
 img { max-width: 100%; height: auto; display: block; }
 a { color: var(--brand); text-underline-offset: 3px; }
-h1, h2, h3 { color: var(--brand-dark); line-height: 1.2; margin: 0 0 .6em; font-weight: 700; letter-spacing: -.01em; }
+h1, h2, h3 { color: var(--brand-ink); line-height: 1.2; margin: 0 0 .6em; font-weight: 700; letter-spacing: -.01em; }
 h1 { font-size: clamp(2rem, 5vw, 3rem); letter-spacing: -.02em; }
 h2 { font-size: clamp(1.6rem, 3.6vw, 2.1rem); }
 h3 { font-size: 1.15rem; }
@@ -74,7 +75,7 @@ p { margin: 0 0 1em; }
 .header { border-bottom: 1px solid var(--line); background: #fff; }
 .header__inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 0; }
 .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--text); }
-.brand img { width: 40px; }
+.brand img { width: 44px; }
 .brand__text { display: flex; flex-direction: column; line-height: 1.25; }
 .brand__text strong { color: var(--brand); font-size: 1.05rem; }
 .brand__text span { font-size: .82rem; color: var(--muted); }
@@ -84,18 +85,12 @@ p { margin: 0 0 1em; }
 .nav .nav__help { color: var(--brand); font-weight: 600; border: 1px solid var(--brand-line); }
 
 /* ---------- Hero ---------- */
-.hero { background: linear-gradient(180deg, var(--brand-softer), #fff); padding: 64px 0 72px; }
-.hero__grid { display: grid; gap: 40px; align-items: center; }
-@media (min-width: 820px) { .hero__grid { grid-template-columns: 1.4fr 1fr; } }
-.hero__event {
-  display: inline-block; font-size: .85rem; font-weight: 600; color: var(--brand);
-  background: var(--brand-soft); border-radius: 999px; padding: 4px 12px; margin-bottom: 18px;
-}
-.hero__lead { font-size: 1.12rem; color: var(--muted); max-width: 52ch; }
-.hero__actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
-.hero__art { display: flex; justify-content: center; }
-.hero__art img { width: min(260px, 60%); opacity: .95; }
-@media (max-width: 819px) { .hero__art { display: none; } }
+.hero { background: linear-gradient(180deg, var(--brand-softer), #fff); padding: 56px 0 72px; text-align: center; }
+.hero__inner { display: flex; flex-direction: column; align-items: center; }
+.hero__logo { margin: 0 0 32px; width: min(560px, 100%); }
+.hero__claim { font-size: clamp(1.3rem, 3vw, 1.6rem); font-weight: 700; color: var(--brand-ink); margin-bottom: 10px; letter-spacing: -.01em; }
+.hero__lead { font-size: 1.1rem; color: var(--muted); max-width: 56ch; }
+.hero__actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 24px; }
 
 /* ---------- Botones ---------- */
 .btn {
@@ -256,15 +251,15 @@ p { margin: 0 0 1em; }
 .ticket {
   max-width: 340px; margin: 0 auto 24px; padding: 28px 24px 22px;
   background: var(--brand); color: #fff; border-radius: 16px; text-align: center;
-  box-shadow: 0 16px 32px -16px rgba(58,14,83,.6);
+  box-shadow: 0 16px 32px -16px rgba(59,26,143,.5);
   animation: rise .45s ease both;
 }
-.ticket__logo { width: 48px; margin: 0 auto 12px; }
+.ticket__logo { width: 72px; margin: 0 auto 12px; }
 .ticket__title { font-size: 1.8rem; font-weight: 700; margin-bottom: 2px; }
 .ticket__score { opacity: .85; margin-bottom: 12px; }
 .ticket__text { font-size: .98rem; margin-bottom: 18px; }
 .ticket__cut { position: relative; border-top: 2px dashed rgba(255,255,255,.35); margin: 0 -24px 16px; }
-.ticket__cut::before, .ticket__cut::after { content: ""; position: absolute; top: -11px; width: 20px; height: 20px; border-radius: 50%; background: #fff; }
+.ticket__cut::before, .ticket__cut::after { content: ""; position: absolute; top: -11px; width: 20px; height: 20px; border-radius: 50%; background: var(--brand-softer); }
 .ticket__cut::before { left: -10px; }
 .ticket__cut::after { right: -10px; }
 .ticket__meta { display: flex; justify-content: space-around; margin: 0; }
