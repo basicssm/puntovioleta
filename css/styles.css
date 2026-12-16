@@ -134,7 +134,7 @@ p { margin: 0 0 1em; }
 .promise__list strong { color: var(--brand-dark); }
 
 .aside { color: var(--muted); font-size: .96rem; }
-.aside--box { margin-top: 32px; background: var(--brand-softer); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 20px; }
+.aside--box { margin-top: 24px; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 20px; }
 
 /* ---------- Acordeón ---------- */
 .accordion { border-top: 1px solid var(--brand-line); }
@@ -169,8 +169,15 @@ p { margin: 0 0 1em; }
 .iceberg__row--base { background: var(--brand); color: #fff; padding-block: 22px; }
 .iceberg__row--base .iceberg__tag { color: var(--brand-line); }
 
+/* ---------- Qué hacer ---------- */
+.howto { display: grid; gap: 18px; }
+@media (min-width: 860px) { .howto { grid-template-columns: repeat(3, 1fr); } }
+.howto__card { border: 1px solid var(--line); border-radius: var(--radius); padding: 24px 24px 8px; background: #fff; }
+.howto__card h3 { font-size: 1.2rem; color: var(--brand); margin-bottom: 14px; }
+.howto__card .list li { font-size: .98rem; }
+
 /* ---------- Ayuda ---------- */
-.contacts { list-style: none; padding: 0; margin: 0; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+.contacts { list-style: none; padding: 0; margin: 0; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
 .contact { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 18px 22px; border-bottom: 1px solid var(--line); }
 .contact:last-child { border-bottom: 0; }
 .contact__info { display: flex; flex-direction: column; min-width: 0; }
@@ -199,6 +206,7 @@ p { margin: 0 0 1em; }
   font-weight: 700; font-size: 1.15rem; color: var(--ko);
   background: #fff; border: 1px solid #ecc9c9; border-radius: 8px; padding: 8px 14px;
 }
+.emergency__app { margin: 14px 0 0; font-size: .94rem; color: var(--muted); }
 .emergency__nums span { font-size: .82rem; font-weight: 500; color: var(--muted); }
 
 /* ---------- Juego ---------- */

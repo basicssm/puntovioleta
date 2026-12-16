@@ -20,7 +20,7 @@
   // ---------- Salida rápida ----------
   function salidaRapida() {
     // replace() evita que el botón "atrás" vuelva a esta página
-    window.location.replace("https://www.aemet.es/");
+    window.location.replace("https://www.asdeex.org/");
   }
   document.getElementById("salida-rapida").addEventListener("click", salidaRapida);
 

@@ -32,4 +32,4 @@ Es una web estática, sin dependencias ni compilación, y **funciona sin conexi�
 ## Privacidad y seguridad
 
 - No se recogen ni se envían datos personales; solo se guarda en el propio dispositivo qué preguntas salieron recientemente.
-- El botón **«Salir rápido»** saca de la página al instante (hacia la web de AEMET) sin dejarla en el historial de «atrás».
+- El botón **«Salir rápido»** saca de la página al instante (hacia la web de Scouts de Extremadura, asdeex.org) sin dejarla en el historial de «atrás».
