@@ -64,7 +64,7 @@
     });
   }
 
-  // ---------- Juego ----------
+  // ---------- Cuestionario ----------
   var game = document.getElementById("game");
   var screens = game.querySelectorAll(".screen");
   var el = {

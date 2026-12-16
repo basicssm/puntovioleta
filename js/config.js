@@ -8,7 +8,7 @@ window.PV_CONFIG = {
   // Nombre que aparece en la cabecera
   federacion: "Scouts de Extremadura · ASDEEX",
 
-  // Juego
+  // Cuestionario «Demuestra lo que sabes»
   preguntasPorPartida: 3,
   aciertosParaPremio: 2,
 

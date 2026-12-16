@@ -1,5 +1,5 @@
 /*
- * BANCO DE PREGUNTAS DEL JUEGO
+ * BANCO DE PREGUNTAS DEL CUESTIONARIO
  * ----------------------------
  * - `opciones`: textos sin letra (la letra A/B/C se pone sola al pintarlas).
  * - `correcta`: índice (empezando en 0) de la opción correcta.

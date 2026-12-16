@@ -1,6 +1,6 @@
 # Punto Violeta Scout
 
-Web/landing de apoyo al Punto Violeta Scout: información sobre violencia de género y acoso en la adolescencia, recursos de ayuda y un juego test para repartir merchandising.
+Web/landing de apoyo al Punto Violeta Scout: información sobre violencia de género y acoso en la adolescencia, recursos de ayuda y un cuestionario («Demuestra lo que sabes») con el que se reparte merchandising.
 
 Pensada para la Actividad Regional de Scouts de Extremadura (ASDEEX), pero reutilizable en cualquier Punto Violeta de ASDE Scouts de España.
 
@@ -9,7 +9,7 @@ Pensada para la Actividad Regional de Scouts de Extremadura (ASDEEX), pero reuti
 Es una web estática, sin dependencias ni compilación, y **funciona sin conexión** (útil si en la actividad no hay cobertura).
 
 - **En local / en la tablet del stand:** abre `index.html` en el navegador.
-- **Publicarla:** sube la carpeta tal cual a GitHub Pages, Netlify, etc. Con un código QR que apunte a la URL, los chavales pueden jugar desde su móvil.
+- **Publicarla:** sube la carpeta tal cual a GitHub Pages, Netlify, etc. Con un código QR que apunte a la URL, los chavales pueden abrirla desde su móvil.
 
 ## Personalizar
 
@@ -21,13 +21,13 @@ Es una web estática, sin dependencias ni compilación, y **funciona sin conexi�
 | Colores y estilos | `css/styles.css` (variables al principio; el violeta es el del logo, `#5a29be`) |
 | Logos | `img/logo-punto-violeta.png` (logo completo), `img/logo-circulo.png` y `img/logo-circulo-blanco.png` (solo el círculo), `img/flor-de-lis-blanca.png` (pie de página). Todos con fondo transparente |
 
-## El juego
+## Cuestionario «Demuestra lo que sabes»
 
 - Cada partida saca **3 preguntas al azar** del banco y baraja el orden de las respuestas (salvo las marcadas con `ordenFijo`).
 - Tras cada respuesta se muestra si es correcta y una explicación.
-- Con **2 aciertos o más** aparece un ticket de premio con un código y la hora, para enseñarlo en el stand.
+- Con **2 aciertos o más** aparece un ticket con un código y la hora, para enseñarlo en el stand.
 - En un mismo dispositivo se evita repetir las preguntas de las últimas partidas.
-- El botón **«Nueva persona»** deja el juego listo para la siguiente persona.
+- El botón **«Nueva persona»** deja el cuestionario listo para la siguiente persona.
 
 ## Privacidad y seguridad
 
