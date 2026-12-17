@@ -4,7 +4,9 @@
   var CFG = window.PV_CONFIG;
   var BANCO = window.PV_PREGUNTAS;
   var LETRAS = ["A", "B", "C", "D", "E"];
-  var RECIENTES_KEY = "pv_recientes";
+  // Preguntas de las últimas partidas: solo en memoria, se pierde al cerrar
+  // o recargar la página. La web no guarda nada en el navegador.
+  var recientes = [];
 
   // ---------- Textos configurables ----------
   document.querySelectorAll("[data-config]").forEach(function (el) {
@@ -25,35 +27,41 @@
   document.getElementById("salida-rapida").addEventListener("click", salidaRapida);
 
   // ---------- Utilidades ----------
+  // Entero aleatorio uniforme en [0, max). Usa el generador criptográfico del
+  // navegador (crypto.getRandomValues) y descarta los valores del final del
+  // rango para que todos los resultados tengan la misma probabilidad.
+  // Si el navegador no lo ofrece, recurre a Math.random().
+  var cripto = window.crypto || window.msCrypto;
+  function azar(max) {
+    if (cripto && cripto.getRandomValues) {
+      var buf = new Uint32Array(1);
+      var limite = 4294967296 - (4294967296 % max);
+      do { cripto.getRandomValues(buf); } while (buf[0] >= limite);
+      return buf[0] % max;
+    }
+    return Math.floor(Math.random() * max);
+  }
+
+  // Barajado Fisher-Yates: todas las ordenaciones son igual de probables
   function barajar(arr) {
     var a = arr.slice();
     for (var i = a.length - 1; i > 0; i--) {
-      var j = Math.floor(Math.random() * (i + 1));
+      var j = azar(i + 1);
       var t = a[i]; a[i] = a[j]; a[j] = t;
     }
     return a;
   }
 
-  function leerRecientes() {
-    try { return JSON.parse(localStorage.getItem(RECIENTES_KEY)) || []; }
-    catch (e) { return []; }
-  }
-  function guardarRecientes(ids) {
-    try { localStorage.setItem(RECIENTES_KEY, JSON.stringify(ids)); } catch (e) { /* sin almacenamiento */ }
-  }
-
   // Elige N preguntas al azar, evitando las de las últimas partidas si es posible
   function elegirPreguntas() {
     var n = Math.min(CFG.preguntasPorPartida, BANCO.length);
-    var recientes = leerRecientes();
     var frescas = BANCO.filter(function (p) { return recientes.indexOf(p.id) === -1; });
     var usadas = BANCO.filter(function (p) { return recientes.indexOf(p.id) !== -1; });
     var elegidas = barajar(frescas).concat(barajar(usadas)).slice(0, n);
 
     var limite = CFG.evitarRepetirUltimas * n;
     if (limite > 0) {
-      var nuevas = elegidas.map(function (p) { return p.id; }).concat(recientes).slice(0, limite);
-      guardarRecientes(nuevas);
+      recientes = elegidas.map(function (p) { return p.id; }).concat(recientes).slice(0, limite);
     }
 
     // Barajamos también el orden de las respuestas
