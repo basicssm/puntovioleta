@@ -275,6 +275,9 @@ p { margin: 0 0 1em; }
 .ticket__meta dd { margin: 0; font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 1.2rem; font-weight: 600; }
 
 @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+.hero__logo img { touch-action: manipulation; -webkit-tap-highlight-color: transparent; user-select: none; -webkit-user-select: none; }
+.hero__logo img.is-egg { animation: wobble .5s ease; }
+@keyframes wobble { 0%,100% { transform: none; } 20% { transform: rotate(-3deg) scale(1.03); } 40% { transform: rotate(3deg) scale(1.03); } 60% { transform: rotate(-2deg); } 80% { transform: rotate(1deg); } }
 @keyframes rise { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
 
 /* ---------- Pie ---------- */

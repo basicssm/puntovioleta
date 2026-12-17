@@ -22,6 +22,36 @@
       : "al menos " + CFG.aciertosParaPremio;
   });
 
+  // ---------- Easter egg: 10 toques seguidos sobre el logo ----------
+  // Cambia «Contra el machismo» por «Contra el fascismo». Otros 10 toques
+  // lo devuelven a su estado original.
+  (function () {
+    var logo = document.querySelector(".hero__logo img");
+    if (!logo) return;
+    var VERSIONES = [
+      { src: logo.getAttribute("src"), alt: logo.getAttribute("alt") },
+      { src: "img/logo-punto-violeta-fascismo.png", alt: "Punto Violeta Scout. Contra el fascismo, escultismo" }
+    ];
+    var TOQUES = 10;
+    var PAUSA_MAX = 800; // ms entre toques; si se para más, se empieza de cero
+    var cuenta = 0, ultimo = 0, actual = 0;
+    new Image().src = VERSIONES[1].src; // precarga, para que el cambio sea instantáneo
+
+    logo.addEventListener("click", function () {
+      var ahora = Date.now();
+      cuenta = ahora - ultimo > PAUSA_MAX ? 1 : cuenta + 1;
+      ultimo = ahora;
+      if (cuenta < TOQUES) return;
+      cuenta = 0;
+      actual = 1 - actual;
+      logo.src = VERSIONES[actual].src;
+      logo.alt = VERSIONES[actual].alt;
+      logo.classList.remove("is-egg");
+      void logo.offsetWidth; // reinicia la animación
+      logo.classList.add("is-egg");
+    });
+  })();
+
   // ---------- Salida rápida ----------
   function salidaRapida() {
     // replace() evita que el botón "atrás" vuelva a esta página
