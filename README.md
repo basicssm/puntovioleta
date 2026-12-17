@@ -25,8 +25,8 @@ Es una web estática, sin dependencias ni compilación, y **funciona sin conexi�
 
 - Cada partida saca **3 preguntas al azar** del banco y baraja el orden de las respuestas (salvo las marcadas con `ordenFijo`).
 - Tras cada respuesta se muestra si es correcta y una explicación.
-- Con **2 aciertos o más** aparece un ticket con un código y la hora, para enseñarlo en el stand.
-- En un mismo dispositivo se evita repetir las preguntas de las últimas partidas.
+- Si se aciertan **las 3** aparece un ticket con un código y la hora, para enseñarlo en el stand.
+- Mientras la página siga abierta se evita repetir las preguntas de las últimas partidas (no se guarda nada en el navegador).
 - El botón **«Nueva persona»** deja el cuestionario listo para la siguiente persona.
 
 ## Privacidad y seguridad

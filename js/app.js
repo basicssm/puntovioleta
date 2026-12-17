@@ -15,8 +15,11 @@
   document.querySelectorAll('[data-n="preguntas"]').forEach(function (el) {
     el.textContent = CFG.preguntasPorPartida;
   });
+  // «las 3» si hay que acertarlas todas; «al menos 2» si basta con algunas
   document.querySelectorAll('[data-n="aciertos"]').forEach(function (el) {
-    el.textContent = CFG.aciertosParaPremio;
+    el.textContent = CFG.aciertosParaPremio >= CFG.preguntasPorPartida
+      ? "las " + CFG.preguntasPorPartida
+      : "al menos " + CFG.aciertosParaPremio;
   });
 
   // ---------- Salida rápida ----------
@@ -164,7 +167,7 @@
   function codigoPremio() {
     var chars = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
     var c = "";
-    for (var i = 0; i < 4; i++) c += chars[Math.floor(Math.random() * chars.length)];
+    for (var i = 0; i < 4; i++) c += chars[azar(chars.length)];
     return "PV-" + c;
   }
 

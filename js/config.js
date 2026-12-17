@@ -10,9 +10,9 @@ window.PV_CONFIG = {
 
   // Cuestionario «Demuestra lo que sabes»
   preguntasPorPartida: 3,
-  aciertosParaPremio: 2,
+  aciertosParaPremio: 3,
 
-  // Evita repetir las preguntas de las últimas N partidas en este dispositivo
-  // (útil si la web está en una tablet en el stand). 0 = desactivado.
+  // Evita repetir las preguntas de las últimas N partidas mientras la página
+  // siga abierta (útil si la web está en una tablet en el stand). 0 = desactivado.
   evitarRepetirUltimas: 2,
 };
